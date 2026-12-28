@@ -19,19 +19,19 @@ A CLI tool for validating environment variables and detecting configuration issu
 ### Global Installation
 
 ```bash
-npm install -g @tarikziads/envdoctor
+npm install -g tarekzyad-envdoctor
 ```
 
 ### Local Installation
 
 ```bash
-npm install --save-dev @tarikziads/envdoctor
+npm install --save-dev tarekzyad-envdoctor
 ```
 
 ### Using npx (No Installation)
 
 ```bash
-npx @tarikziads/envdoctor check
+npx tarekzyad-envdoctor check
 ```
 
 ## Quick Start
@@ -303,8 +303,8 @@ EnvDoctor is designed with security in mind:
 You can also use EnvDoctor as a library in your TypeScript/JavaScript projects:
 
 ```typescript
-import { checkEnv } from "@tarikziads/envdoctor";
-import { RequiredValidator, NumberValidator, UrlValidator } from "@tarikziads/envdoctor";
+import { checkEnv } from "tarekzyad-envdoctor";
+import { RequiredValidator, NumberValidator, UrlValidator } from "tarekzyad-envdoctor";
 
 const example = `
   PORT=3000

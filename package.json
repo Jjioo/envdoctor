@@ -1,5 +1,5 @@
 {
-  "name": "@tarikziads/envdoctor",
+  "name": "tarekzyad-envdoctor",
   "version": "0.1.0",
   "description": "A CLI tool for validating environment variables and detecting configuration issues.",
   "bin": {

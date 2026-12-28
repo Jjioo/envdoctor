@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "A CLI tool for validating environment variables and detecting configuration issues.",
   "bin": {
-    "envdoctor": "./dist/cli/index.js"
+    "envdoctor": "dist/cli/index.js"
   },
   "scripts": {
     "dev": "tsx src/cli/index.ts",
